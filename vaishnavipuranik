@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Travels</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #0d6efd;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #0d6efd;
+        }
+
+        .hero {
+            background: url('https://source.unsplash.com/1600x600/?travel') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+        }
+
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .packages {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            width: 250px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #0d6efd;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        button {
+            background: #0d6efd;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #084298;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dream Travels</h1>
+    <p>Your Journey Begins Here</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#packages">Packages</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Explore the World</h1>
+    <p>Book your dream vacation today</p>
+    <button>Book Now</button>
+</section>
+
+<section id="packages" class="section">
+    <h2>Popular Packages</h2>
+
+    <div class="packages">
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?beach" alt="Goa">
+            <h3>Goa</h3>
+            <p>3 Days / 2 Nights</p>
+            <button>Book</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?mountains" alt="Manali">
+            <h3>Manali</h3>
+            <p>5 Days / 4 Nights</p>
+            <button>Book</button>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/300x200/?dubai" alt="Dubai">
+            <h3>Dubai</h3>
+            <p>4 Days / 3 Nights</p>
+            <button>Book</button>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>We provide the best travel packages at affordable prices.</p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: info@dreamtravels.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 Dream Travels</p>
+</footer>
+
+</body>
+</html>
